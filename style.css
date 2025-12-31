@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fef3c7;
+  padding: 40px;
+  text-align: center;
+}
+
+.saloon-card {
+  max-width: 400px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.services {
+  padding: 20px;
+  background: #fde68a;
+  border-radius: 12px;
+}
+
+.service-btn {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 12px;
+  font-size: 16px;
+  background: #d97706;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.service-btn:hover {
+  background: #b45309;
+}
+
+.note {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #444;
+}
